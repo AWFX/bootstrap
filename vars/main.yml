@@ -1,11 +1,14 @@
 ---
 pkgs:
-  - zsh
-  - zsh-autosuggestions
-  - zsh-syntax-highlighting
+  - bash-completion
   - btop
   - vim
   - nano
   - git
   - curl
   - nftables
+
+zsh_pkgs:
+  - zsh
+  - zsh-autosuggestions
+  - zsh-syntax-highlighting

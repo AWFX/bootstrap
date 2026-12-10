@@ -1,0 +1,12 @@
+- name: install pkgs for zsh
+  ansible.builtin.dnf:
+    name: "{{ zsh_pkgs }}"
+    state: present
+
+- name: setup zsh configuration
+  ansible.builtin.copy:
+    src: zshrc
+    dest: "/home/{{ username }}/.zshrc"
+    owner: "{{ username }}"
+    group: "{{ username }}"
+    mode: "0644"
